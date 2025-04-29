@@ -20,7 +20,9 @@
 
 ## 💬 2. 실시간 채팅 - 경기별 채팅방
 
-![채팅_시작화면](images/2_chat_start.png)
+![채팅_시작화면]
+![image](https://github.com/user-attachments/assets/132b11e6-9fa1-4a36-96fc-9d72d76e9531)
+
 
 - **경기별 실시간 채팅 기능**
   - 경기 화면에서 채팅방으로 바로 진입 가능
