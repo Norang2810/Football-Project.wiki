@@ -20,7 +20,7 @@
 
 ## 💬 2. 실시간 채팅 - 경기별 채팅방
 
-![채팅_시작화면]
+[채팅_시작화면]
 ![image](https://github.com/user-attachments/assets/132b11e6-9fa1-4a36-96fc-9d72d76e9531)
 
 
@@ -33,7 +33,9 @@
 
 ## 💬 3. 실시간 채팅 중 - 뱃지 표시 및 실시간 반응
 
-![실시간 채팅 뱃지](images/3_chatting_with_badge.png)
+[실시간 채팅 뱃지]
+![image](https://github.com/user-attachments/assets/ec0fc19c-a6d4-43a2-a4f4-4e43202ef9cd)
+
 
 - **채팅 참여자에게 Silver Badge 등 등급 표시**
 - **실시간 대화 반영 및 사용자별 구분 용이**
