@@ -71,7 +71,8 @@
 ## 🧾 6. 경기 결과 확인 창
 
 [결과창]
-![image](https://github.com/user-attachments/assets/d39d5f30-8655-439b-9dd3-4e3d7adc2291)
+![image](https://github.com/user-attachments/assets/7b96a261-21c1-43bf-8b5f-1a5395328647)
+
 
 
 - **종료된 경기의 스코어 및 결과 확인**
@@ -83,7 +84,8 @@
 ## 🛒 7. 포인트 상점
 
 [포인트 상점]
-![image](https://github.com/user-attachments/assets/5a816928-2abe-4169-bad1-80b08b33fbd1)
+![image](https://github.com/user-attachments/assets/d6b819cc-f0f8-49d5-a689-38a98db1de2a)
+
 
 
 - **포인트로 EPL 유니폼 및 등급 뱃지 구매 가능**
@@ -94,8 +96,9 @@
 
 ## 👤 8. 내 정보 수정 화면
 
-![정보 수정]
-![Uploading image.png…]()
+[정보 수정]
+![image](https://github.com/user-attachments/assets/34de4883-8f2a-4f31-8d76-f1135c920a87)
+
 
 
 - **회원 정보 수정 기능**
