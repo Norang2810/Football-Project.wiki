@@ -6,7 +6,9 @@
 
 ## 🏆 1. 메인화면 - 리그 순위 및 경기 일정
 
-![메인화면](images/1_main_schedule.png)
+![메인화면]
+![image](https://github.com/user-attachments/assets/35c63241-e684-42e9-8d89-5d5796aac182)
+
 
 - **프리미어 리그 실시간 순위표 제공**
   - 팀별 순위와 승점 정보를 직관적으로 확인 가능
