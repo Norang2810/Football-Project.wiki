@@ -58,7 +58,9 @@
 
 ## 🎯 5. 승부 예측 (배팅 기능)
 
-![배팅 팝업](images/5_betting_popup.png)
+[배팅 팝업]
+![image](https://github.com/user-attachments/assets/6c743e08-2f04-4007-bc57-08b999d1e9cd)
+
 
 - **경기별 승/무/패 예측 및 포인트 배팅 가능**
 - **배팅 금액과 결과 선택 후 `배팅하기` 버튼 클릭**
@@ -68,7 +70,9 @@
 
 ## 🧾 6. 경기 결과 확인 창
 
-![결과창](images/6_result_modal.png)
+[결과창]
+![image](https://github.com/user-attachments/assets/d39d5f30-8655-439b-9dd3-4e3d7adc2291)
+
 
 - **종료된 경기의 스코어 및 결과 확인**
 - **배팅 여부에 따라 포인트 지급 또는 미지급 안내**
@@ -78,7 +82,9 @@
 
 ## 🛒 7. 포인트 상점
 
-![포인트 상점](images/7_point_shop.png)
+[포인트 상점]
+![image](https://github.com/user-attachments/assets/5a816928-2abe-4169-bad1-80b08b33fbd1)
+
 
 - **포인트로 EPL 유니폼 및 등급 뱃지 구매 가능**
 - **Silver/Gold/Diamond 등 다양한 뱃지 시스템**
@@ -88,7 +94,9 @@
 
 ## 👤 8. 내 정보 수정 화면
 
-![정보 수정](images/8_user_edit.png)
+![정보 수정]
+![Uploading image.png…]()
+
 
 - **회원 정보 수정 기능**
   - 이름, 닉네임, 주소, 생년월일, 이메일, 전화번호
