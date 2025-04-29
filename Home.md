@@ -45,7 +45,9 @@
 
 ## 📝 4. 커뮤니티 게시판
 
-![게시판](images/4_board.png)
+[게시판]
+![image](https://github.com/user-attachments/assets/02dd6915-5a05-4210-90f2-bb6229a88ea1)
+
 
 - **글 작성 / 수정 / 삭제 / 댓글 기능 포함**
 - **좋아요/싫어요 기능**
