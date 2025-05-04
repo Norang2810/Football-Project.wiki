@@ -97,7 +97,9 @@
 ## 👤 8. 내 정보 수정 화면
 
 [정보 수정]
-![image](https://github.com/user-attachments/assets/34de4883-8f2a-4f31-8d76-f1135c920a87)
+![image]
+![image](https://github.com/user-attachments/assets/95fc7218-ff47-4a51-870b-bc8f2bd214b0)
+
 
 
 
