@@ -4,9 +4,9 @@
 
 ---
 
-## 🏆 1. 메인화면 - 리그 순위 및 경기 일정
+## 🏆 1. 메인화면 - 리그 순위 및 경기 일정  
 
-[메인화면]
+[메인화면]  
 ![image](https://github.com/user-attachments/assets/35c63241-e684-42e9-8d89-5d5796aac182)
 
 
@@ -32,10 +32,10 @@
 
 ---
 
-## 💬 3. 실시간 채팅 중 - 뱃지 표시 및 실시간 반응
+## 💬 3. 실시간 채팅 중 - 뱃지 표시 및 실시간 반응  
 
 
-[실시간 채팅 뱃지]
+[실시간 채팅 뱃지]  
 ![image](https://github.com/user-attachments/assets/ec0fc19c-a6d4-43a2-a4f4-4e43202ef9cd)
 
 
@@ -69,9 +69,9 @@
 
 ---
 
-## 🧾 6. 경기 결과 확인 창
+## 🧾 6. 경기 결과 확인 창  
 
-[결과창]
+[결과창]  
 ![image](https://github.com/user-attachments/assets/7b96a261-21c1-43bf-8b5f-1a5395328647)
 
 
@@ -95,10 +95,10 @@
 
 ---
 
-## 👤 8. 내 정보 수정 화면
+## 👤 8. 내 정보 수정 화면  
 
 
-[정보 수정]
+[정보 수정]  
 ![image](https://github.com/user-attachments/assets/95fc7218-ff47-4a51-870b-bc8f2bd214b0)
 
 
